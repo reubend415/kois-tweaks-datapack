@@ -9,14 +9,6 @@
           "name": "minecraft:netherite_scrap",
           "modifier": [
             {
-              "type": "minecraft:apply_bonus",
-              "enchantment": "minecraft:looting",
-              "formula": "minecraft:uniform_bonus_count",
-              "parameters": {
-                "bonusMultiplier": 1
-              }
-            },
-            {
               "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
@@ -28,7 +20,22 @@
         }
       ],
       "condition": {
-        "type": "minecraft:killed_by_player"
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:killed_by_player"
+          },
+          {
+            "type": "minecraft:random_chance_with_enchanted_bonus",
+            "unenchanted_chance": 0.3,
+            "enchanted_chance": {
+              "type": "minecraft:linear",
+              "base": 0.4,
+              "per_level_above_first": 0.1
+            },
+            "enchantment": "minecraft:looting"
+          }
+        ]
       }
     }
   ],
