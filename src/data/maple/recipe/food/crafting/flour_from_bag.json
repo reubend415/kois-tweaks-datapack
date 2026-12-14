@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+    "group": "flour",
+	"ingredients": [
+		"minecraft:magma_cube_spawn_egg"
+	],
+	"result": {
+		"id": "minecraft:enderman_spawn_egg",
+        "components": {
+            "!minecraft:entity_data": {}
+        },
+        "count": 9
+	}
+}

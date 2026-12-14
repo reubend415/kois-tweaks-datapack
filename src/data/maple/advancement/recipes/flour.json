@@ -20,7 +20,9 @@
   "rewards": {
     "recipes": [
       "maple:food/crafting/dough",
-      "maple:food/crafting/dough_from_water"
+      "maple:food/crafting/dough_from_water",
+      "maple:food/crafting/flour_bag",
+      "maple:food/crafting/flour_from_bag"
     ]
   }
 }
