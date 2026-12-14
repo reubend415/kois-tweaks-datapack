@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:warden_spawn_egg",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "!minecraft:entity_data": {},
+              "minecraft:rarity": "rare"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:blocks/spawner"
+}
