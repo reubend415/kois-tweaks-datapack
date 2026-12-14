@@ -19,7 +19,7 @@
 			"ticks": 18000
 		},
 		"minecraft:roll_village_siege": 42000,
-		"minecraft:wake_up_from_sleep": 0
+		"minecraft:wake_up_from_sleep": 1000
 	},
 	"tracks": {
 		"minecraft:audio/firefly_bush_sounds": {
@@ -52,7 +52,7 @@
 			"ease": "constant",
 			"keyframes": [
 				{
-					"ticks": 1667,
+					"ticks": 1000,
 					"value": 0.7
 				},
 				{
