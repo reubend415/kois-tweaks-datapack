@@ -22,7 +22,8 @@
   ],
   "rewards": {
     "recipes": [
-      "maple:crafting/black_dye_from_coals"
+      "maple:crafting/black_dye_from_coals",
+      "minecraft:torch"
     ]
   }
 }
