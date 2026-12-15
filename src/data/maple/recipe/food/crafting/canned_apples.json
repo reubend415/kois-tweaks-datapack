@@ -18,6 +18,8 @@
 			},
 			"minecraft:consumable": {
 				"has_consume_particles": false,
+				"sound": "minecraft:item.honey_bottle.drink",
+				"animation": "drink",
 				"on_consume_effects": [
 					{
 						"type": "minecraft:apply_effects",
