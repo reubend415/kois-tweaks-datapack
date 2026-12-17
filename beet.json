@@ -4,8 +4,8 @@
 
     "data_pack": {
         "load": ["src"],
-        "min_format": [121, 0],
-        "max_format": [121, 0],
+        "min_format": [129, 0],
+        "max_format": [129, 0],
         "filter": {
             "block": [
                 {
@@ -50,8 +50,8 @@
 
     "resource_pack": {
         "load": ["src"],
-        "min_format": [97, 1],
-        "max_format": [97, 1]
+        "min_format": [104, 1],
+        "max_format": [104, 1]
     },
     "require": ["beet.contrib.unknown_files"],
 

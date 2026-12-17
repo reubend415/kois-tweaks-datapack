@@ -6,8 +6,8 @@
   "result": {
     "id": "minecraft:stone_axe",
     "components": {
-      "minecraft:repair_cost": 0,
-      "minecraft:damage": 0
+			"minecraft:repair_cost": 0,
+			"minecraft:damage": 0
     }
   }
 }

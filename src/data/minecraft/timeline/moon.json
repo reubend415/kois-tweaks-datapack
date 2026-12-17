@@ -1,40 +1,40 @@
 {
-	"period_ticks": 576000,
+	"period_ticks": 384000,
 	"clock": "minecraft:overworld",
 	"tracks": {
 		"minecraft:gameplay/surface_slime_spawn_chance": {
 			"ease": "constant",
 			"keyframes": [
 				{
-					"ticks": 0,
+					"ticks": 2000,
 					"value": 0.5
 				},
 				{
-					"ticks": 72000,
+					"ticks": 50000,
 					"value": 0.375
 				},
 				{
-					"ticks": 144000,
+					"ticks": 98000,
 					"value": 0.25
 				},
 				{
-					"ticks": 216000,
+					"ticks": 146000,
 					"value": 0.125
 				},
 				{
-					"ticks": 288000,
+					"ticks": 194000,
 					"value": 0
 				},
 				{
-					"ticks": 360000,
+					"ticks": 242000,
 					"value": 0.125
 				},
 				{
-					"ticks": 432000,
+					"ticks": 290000,
 					"value": 0.25
 				},
 				{
-					"ticks": 504000,
+					"ticks": 338000,
 					"value": 0.375
 				}
 			],
@@ -43,7 +43,7 @@
 		"minecraft:visual/moon_phase": {
 			"keyframes": [
 				{
-					"ticks": 0,
+					"ticks": 2000,
 					"value": "full_moon"
 				},
 				{
@@ -51,31 +51,31 @@
 					"value": "waning_gibbous"
 				},
 				{
-					"ticks": 108000,
+					"ticks": 84000,
 					"value": "first_quarter"
 				},
 				{
-					"ticks": 180000,
+					"ticks": 132000,
 					"value": "waning_crescent"
 				},
 				{
-					"ticks": 252000,
+					"ticks": 180000,
 					"value": "new_moon"
 				},
 				{
-					"ticks": 324000,
+					"ticks": 228000,
 					"value": "waxing_crescent"
 				},
 				{
-					"ticks": 396000,
+					"ticks": 276000,
 					"value": "third_quarter"
 				},
 				{
-					"ticks": 468000,
+					"ticks": 324000,
 					"value": "waxing_gibbous"
 				},
 				{
-					"ticks": 540000,
+					"ticks": 372000,
 					"value": "full_moon"
 				}
 			]
@@ -89,7 +89,7 @@
 					"value": 90
 				},
 				{
-					"ticks": 576000,
+					"ticks": 384000,
 					"value": 2610
 				}
 			]
