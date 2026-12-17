@@ -1,0 +1,55 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"cookingtime": 200,
+	"experience": 0.35,
+	"ingredient": "minecraft:carrot",
+	"result": {
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "maple:steamed_carrots",
+			"minecraft:item_name": {
+				"translate": "item.maple.steamed_carrots"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\uE00D\uE00D",
+					"color": "green",
+					"italic": false
+				},
+				{
+					"translate": "effect.maple.night_vision",
+					"with": [
+						"0:10"
+					],
+					"color": "green",
+					"italic": false
+				}
+			],
+            "minecraft:food": {
+				"nutrition": 4,
+				"saturation": 8,
+				"can_always_eat": false
+			},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"has_consume_particles": true,
+                "sound": "entity.generic.eat",
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:night_vision",
+								"amplifier": 0,
+								"duration": 200,
+								"show_particles": false,
+								"show_icon": true
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}

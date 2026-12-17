@@ -21,6 +21,8 @@
 
   "item.maple.grilled_tomatoes": "Grilled Tomatoes",
   "item.maple.pickled_tomatoes": "Pickled Tomatoes",
+  "item.maple.steamed_carrots": "Steamed Carrots",
+  "item.maple.pickled_carrots": "Pickled Carrots",
   "item.maple.bruschetta": "Bruschetta",
   "item.maple.cheese_pizza": "Cheese Pizza",
   "item.maple.meat_pizza": "Meat Pizza",
@@ -56,6 +58,7 @@
   "effect.maple.strength_2": " Strength II (%s)",
   "effect.maple.invisibility": " Invisibility (%s)",
   "effect.maple.fire_resistance": "\uE014 Fire Resistance (%s)",
+  "effect.maple.night_vision": "\uE015 Night Vision (%s)",
   "effect.maple.resistance": "\uE008 Resistance (%s)",
   "effect.maple.resistance_2": "\uE008 Resistance II (%s)",
   "effect.maple.speed": "\uE022 Swiftness (%s)",
