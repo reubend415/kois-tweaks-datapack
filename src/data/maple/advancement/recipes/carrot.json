@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_carrot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:carrot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_carrot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "maple:food/smoking/steamed_carrots",
+      "maple:food/campfire/steamed_carrots",
+      "maple:food/crafting/pickled_carrots",
+      "maple:food/crafting/gajar_halwa"
+    ]
+  }
+}

@@ -330,6 +330,12 @@
 			"conditions": {
 				"recipes": "maple:food/crafting/honied_french_toast"
 			}
+		},
+		"made_gajar_halwa": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "maple:food/crafting/gajar_halwa"
+			}
 		}
 	},
 	"requirements": [
@@ -388,7 +394,8 @@
 			"made_cheese_from_milk",
 			"made_mass_oxidize_copper_block",
 			"made_pumpkin_soup",
-			"made_honied_french_toast"
+			"made_honied_french_toast",
+			"made_gajar_halwa"
 		]
 	],
 	"rewards": {
