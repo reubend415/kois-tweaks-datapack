@@ -16,6 +16,7 @@
       },
       "minecraft:consumable": {
         "has_consume_particles": true,
+        "sound": "entity.generic.eat",
         "on_consume_effects": [
           {
             "type": "minecraft:apply_effects",

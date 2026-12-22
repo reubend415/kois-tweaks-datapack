@@ -322,7 +322,7 @@
 		"made_pumpkin_soup": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipes": "maple:food/crafting/pumpkin_soup"
+				"recipes": "maple:food/crafting/raw_pumpkin_soup"
 			}
 		},
 		"made_honied_french_toast": {
